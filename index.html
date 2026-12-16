@@ -89,7 +89,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
   <div class="wrap">
     <p class="kicker">SENTINEL – FIELD INTELLIGENCE</p>
     <h1 class="title">User Guide</h1>
-    <p class="sub">Version 3.10.6 · Updated December 2026</p>
+    <p class="sub">Version 3.10.7 · Updated December 2026</p>
     <p class="actions">
       <a class="btn" href="Sentinel-User-Guide.pdf" download>Download PDF</a>
       <a class="btn ghost" href="https://apps.apple.com/us/app/sentinel-field-intelligence/id6761101801" target="_blank" rel="noopener">App Store (U.S.)</a>
@@ -785,7 +785,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <td><strong>Image Analysis</strong></td>
 <td>a direct image URL</td>
 <td>nothing</td>
-<td>reverse image search, EXIF and forensics sites. For a photo in your library, use Image Forensics</td>
+<td>Google Lens and TinEye (with an image URL), EXIF and forensics sites. For a photo in your library, see <a href="#image-analysis">Image Analysis</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -797,6 +797,19 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <li><strong>IP location</strong> is country level only. Location below country level is often inaccurate.</li>
 </ul>
 <p>Sentinel does not link to people-search or background-check report sites.</p>
+<h2 id="image-analysis">Image Analysis: check if a photo appears elsewhere online</h2>
+<p>Home › IMAGES › <strong>Image Analysis</strong>. This helps you check if a photo appears elsewhere online. It does not recognise faces or identify people.</p>
+<div class="gallery">
+<figure>
+<img loading="lazy" src="img/42_image_analysis.jpg" alt="Image Analysis: the image URL field and the Photo from your library card" />
+<figcaption aria-hidden="true">Image Analysis: the image URL field and the Photo from your library card</figcaption>
+</figure>
+</div>
+<ul>
+<li><strong>A photo on the web.</strong> Paste a direct image URL and tap <code>Analyze Image</code>. <code>Google Lens</code> and <code>TinEye</code> open in your browser with the address filled in.</li>
+<li><strong>A photo from your library.</strong> On the card <code>Photo from your library</code>, open <code>Google Images</code> or <code>TinEye</code>, tap the camera icon (Google Images) or <code>Upload</code> (TinEye), and choose the photo on that site yourself. Sentinel does not see or send it. The site receives the photo under its own terms.</li>
+<li>To analyse a library photo itself (metadata, error levels, hidden data), use <a href="#image-forensics">Image Forensics</a>.</li>
+</ul>
 <h1 id="map-view">Map View</h1>
 <p>A street-level field map on Apple Maps for planning the approach. Home › TOOLS &amp; RECORDS › <strong>Map View</strong>.</p>
 <div class="gallery">
@@ -1166,7 +1179,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <li><strong>Always under your control.</strong> Sentinel lives on the iPhone or iPad in your pocket, locked behind Face ID, Touch ID or your passcode. One shake locks it instantly.</li>
 <li><strong>On your device, encrypted.</strong> Cases, case photos, notes, history, saved briefs, pins and settings are encrypted with AES-256-GCM, on top of iPhone’s own encryption. The keys are kept in the iOS Keychain, on this device only.</li>
 <li><strong>Nothing in the cloud.</strong> There is no cloud sync and no telemetry. Sentinel’s server does not store your searches, results or AI prompts.</li>
-<li><strong>Gone for good.</strong> <strong>Wipe All Data</strong> deletes your cases, notes, history and settings and destroys the encryption keys. What is left cannot be read.</li>
+<li><strong>Gone for good.</strong> <strong>Wipe All Data</strong> deletes your cases, notes, history and settings and destroys the encryption keys. What is left cannot be read. Your subscription details are kept, see <a href="#what-wipe-all-data-does">What Wipe All Data does</a>.</li>
 <li><strong>Lost or stolen?</strong> Erase the device remotely with Apple’s Find My, and Sentinel’s data goes with it.</li>
 </ul>
 <h2 id="locking">Locking</h2>
@@ -1203,7 +1216,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <p>What Sentinel does not do: its server does not store your searches, results or AI prompts. It keeps only usage counts per subscription and installation, to apply the plan limits. There is no user account to sign up for, and your searches are not recorded together with your subscription. Your cases, notes and history stay encrypted on your device.</p>
 <p>The details are in the Privacy Policy: <a href="https://sentinelosint.github.io/sentinel-privacy/" target="_blank" rel="noopener" class="uri">https://sentinelosint.github.io/sentinel-privacy/</a></p>
 <h2 id="what-wipe-all-data-does">What Wipe All Data does</h2>
-<p>Wipe All Data asks twice, then deletes cases, case photos, the new-case draft, notes, history, saved Field Briefs, the Watch List, settings (including AI consent, API keys, pins and branding) and the audit log, and destroys the encryption keys. It does not reset the free trial or your usage counters, and your subscription stays active. Photos in your library and PDFs you have already shared are outside Sentinel and are not affected.</p>
+<p>Wipe All Data asks twice, then deletes cases, case photos, the new-case draft, notes, history, saved Field Briefs, the Watch List, settings (including AI consent, API keys, pins and branding) and the audit log, and destroys the encryption keys. It keeps your subscription plan, the time of the last subscription check and your subscription ID, so that you do not lose access to a paid plan. It also keeps the items stored in the iOS Keychain (a random install identifier, the trial start date and usage counters), so it does not reset the free trial or your usage counts. Photos in your library and PDFs you have already shared are outside Sentinel and are not affected.</p>
 <h1 id="plans-and-limits">Plans and limits</h1>
 <div class="tw"><table>
 <colgroup>
@@ -1309,6 +1322,12 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <li><strong>Essential Yearly</strong> is the same Essential plan, billed once a year, with the same limits (AI analyses and Web Briefs are still counted per month). A monthly Essential subscriber can choose it on the plans screen. Pro is monthly.</li>
 <li>Subscriptions are billed through Apple. You can subscribe during the trial (Home › <code>View Plans</code>, or Security › Subscription) and manage or cancel in your Apple account settings. The plans screen takes each price from the App Store and shows it in your own currency; the prices in the table above are those of the U.S. and Canadian stores.</li>
 </ul>
+<h2 id="subscription-checks-and-plan-changes">Subscription checks and plan changes</h2>
+<ul>
+<li><strong>Check at launch.</strong> Sentinel starts with the plan saved on your device and confirms the subscription with Apple in the background.</li>
+<li><strong>7 days without a check.</strong> A saved Essential or Pro plan keeps working for up to 7 days after the last successful check, for example offline. After that Sentinel shows <code>Subscription check needed</code>: connect to the internet and tap <code>Restore Purchases</code>. Your data stays on the device.</li>
+<li><strong>Essential Monthly ↔ Essential Yearly.</strong> Both are the same Essential plan, so a change takes effect when the current period ends. After you confirm it, Sentinel shows <code>Plan Change Scheduled</code> with the date, and the plans screen shows <code>Switching on [date]</code> instead of the button. You keep Essential until then. Open the plans screen from Security › Subscription › <code>Upgrade to Pro</code>.</li>
+</ul>
 <h1 id="lawful-use">Lawful use</h1>
 <p>Sentinel is for lawful professional research by investigators and security professionals.</p>
 <ul>
@@ -1329,7 +1348,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <p><strong>Can someone see my case photos in the Photos app?</strong> No. Case photos are encrypted inside Sentinel. A photo you added from your library is still in your library until you delete it there.</p>
 <p><strong>Which AI does the trial include?</strong> One AI Field Brief. Everything that runs without AI is included too: the automatic checks, guided sources, maps, Image Forensics, cases and PDFs. Full Analysis, Web Brief and the other AI features come with Essential and Pro.</p>
 <p><strong>Can I use Sentinel without AI?</strong> Yes. Answer <code>Not now</code> to the AI question, or withdraw AI data sharing in Security › Privacy. Searches, automated checks, guided links, maps, cases and notes all work without AI.</p>
-<p><strong>Does Wipe All Data restart my trial?</strong> No. Trial and usage counters are kept so that wiping data cannot reset them.</p>
+<p><strong>Does Wipe All Data restart my trial?</strong> No. Trial and usage counters are kept so that wiping data cannot reset them. Your subscription plan and subscription ID are kept too.</p>
 <p><strong>What happens when my trial ends?</strong> Sentinel shows a plans screen. Your data is kept on the device and is available again when you subscribe.</p>
 <p><strong>How do I contact support?</strong> Security › Help › <strong>Support</strong>, or email <strong>sentinelosintapp@protonmail.com</strong>.</p>
 <h2 id="links">Links</h2>
