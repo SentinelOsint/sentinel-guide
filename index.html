@@ -89,7 +89,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
   <div class="wrap">
     <p class="kicker">SENTINEL – FIELD INTELLIGENCE</p>
     <h1 class="title">User Guide</h1>
-    <p class="sub">Version 3.10.5 · Updated December 2026</p>
+    <p class="sub">Version 3.10.6 · Updated December 2026</p>
     <p class="actions">
       <a class="btn" href="Sentinel-User-Guide.pdf" download>Download PDF</a>
       <a class="btn ghost" href="https://apps.apple.com/us/app/sentinel-field-intelligence/id6761101801" target="_blank" rel="noopener">App Store (U.S.)</a>
@@ -125,7 +125,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <li><strong>See the approach, not just the address.</strong> Pins for target, staging and exit, and Apple’s Look Around at street level.</li>
 <li><strong>Notes by voice.</strong> Dictate field notes while it is fresh.</li>
 <li><strong>No account, no cloud.</strong> Nothing to sign up for. Your case file stays encrypted on your device, behind Face ID, and one shake locks it.</li>
-<li><strong>Monthly through Apple.</strong> No contract, no setup fee; cancel any time in your Apple account.</li>
+<li><strong>Billed through Apple.</strong> Monthly, or Essential by the year. No contract, no setup fee; cancel any time in your Apple account.</li>
 </ul>
 <p><strong>What Sentinel is not:</strong> it is not a people-search or skip-trace database, and it does not replace the data provider you already use. It is the tool you carry to the door.</p>
 <h2 id="about-the-developer">About the developer</h2>
@@ -164,7 +164,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <li>Canada: <a href="https://apps.apple.com/ca/app/sentinel-field-intelligence/id6761101801" target="_blank" rel="noopener" class="uri">https://apps.apple.com/ca/app/sentinel-field-intelligence/id6761101801</a></li>
 </ul>
 <p>The first time you unlock Sentinel, a <strong>7-day free trial</strong> starts automatically. There is no sign-up and no payment card, and the trial never turns into a paid plan on its own. While the trial is active, the home screen shows <code>Free trial · N days left</code> with a <code>View Plans</code> button. Deleting and reinstalling the app does not restart the trial.</p>
-<p>The trial includes everything except the AI features: 5 Pre-Contact searches per day, every automated check, all guided sources, Safety Before Contact, Map View with Look Around, Image Forensics (without the AI interpretation), cases with photos, notes and PDF export. Field Brief, Full Analysis, Web Brief and the other AI features come with Essential and Pro. Tap <code>See a sample brief</code> to see what a Field Brief looks like. See <a href="#plans-and-limits">Plans and limits</a>.</p>
+<p>The trial includes all the search tools and <strong>one AI Field Brief</strong>: 5 Pre-Contact searches per day, every automated check, all guided sources, Safety Before Contact, Map View with Look Around, Image Forensics (without the AI interpretation), cases with photos, notes and PDF export. Full Analysis, Web Brief and the other AI features come with Essential and Pro. The Field Brief card shows <code>1 Field Brief included in your trial</code>; after you have used it, it shows <code>You've used the Field Brief included in your trial</code> and <code>View Plans</code>. Tap <code>See a sample brief</code> to see what a Field Brief looks like before you use yours. See <a href="#plans-and-limits">Plans and limits</a>.</p>
 <h2 id="unlocking-the-app">Unlocking the app</h2>
 <p>Sentinel opens on a lock screen and uses the protection your device already has:</p>
 <ul>
@@ -174,7 +174,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 </ul>
 <p>Sentinel asks for Face ID again when you come back to it, locks fully after the auto-lock timeout (15 minutes by default), and locks immediately when you shake the phone. See <a href="#locking">Locking</a>. After 5 failed attempts it waits 30 seconds, and the wait doubles with each further 5 failed attempts.</p>
 <h2 id="ai-consent">AI consent</h2>
-<p>AI features are part of Essential and Pro, so during the free trial this question does not appear. The first time a subscriber starts an AI feature (for example <code>Generate Field Brief</code>), Sentinel asks for permission with an alert titled <code>AI analysis</code>. It explains that the information you submit for that analysis is sent through Sentinel’s server to Anthropic, which provides the Claude AI models. What is sent depends on the feature: typically what you searched for, your role and purpose, the results and any notes the analysis uses. Sentinel’s server passes it on without storing it; Anthropic processes it under its own terms, described in the Privacy Policy. You can choose <code>Allow</code>, <code>Not now</code> or read the <code>Privacy Policy</code>.</p>
+<p>The first time you start an AI feature (for example <code>Generate Field Brief</code>, including the one in the free trial), Sentinel asks for permission with an alert titled <code>AI analysis</code>. It explains that the information you submit for that analysis is sent through Sentinel’s server to Anthropic, which provides the Claude AI models. What is sent depends on the feature: typically what you searched for, your role and purpose, the results and any notes the analysis uses. Sentinel’s server passes it on without storing it; Anthropic processes it under its own terms, described in the Privacy Policy. You can choose <code>Allow</code>, <code>Not now</code> or read the <code>Privacy Policy</code>.</p>
 <ul>
 <li><code>Not now</code>: nothing is sent, and you can keep working without AI.</li>
 <li><code>Allow</code>: Sentinel remembers your choice. You can withdraw it at any time in <strong>Security › Privacy › Withdraw AI data sharing</strong>.</li>
@@ -297,7 +297,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <td><strong>AI button</strong> (<code>Generate Field Brief</code>, <code>Full Analysis</code>, <code>Generate Web Brief</code>, <code>AI Analysis</code> and the case AI buttons)</td>
 <td>sends the information through Sentinel’s server to Anthropic’s Claude models and shows a written analysis. Web Brief also uses Anthropic’s web search</td>
 <td>what you searched for, your role and purpose, the results (for example list matches) and any case notes the analysis uses. Not your subscription ID, install ID or IP address. Only with your consent</td>
-<td>AI analyses or Web Briefs (Essential and Pro)</td>
+<td>AI analyses or Web Briefs (Essential and Pro; the trial has one Field Brief)</td>
 </tr>
 </tbody>
 </table></div>
@@ -576,7 +576,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <h2 id="more-results">More results</h2>
 <p>Below GUIDED CHECKS, <strong>SUPPORTING INTELLIGENCE SOURCES</strong> lists every result group for your input type. The line under the title tells how many public sources this search links to and across how many modules, for example <code>This search links to 79 public sources across 15 modules</code>. The number depends on the search. Groups marked <code>QUERY EXECUTED</code> ran automatically; groups marked <code>AVAILABLE</code> contain links. Tap a link to open it. Long-press a link to tag it as <code>Evidence</code>, <code>Lead</code> or <code>Verified</code> while you work.</p>
 <h2 id="field-brief">Field Brief</h2>
-<p>Tap <strong>Generate Field Brief</strong> for a short AI-assisted summary (Essential and Pro). It uses 1 AI analysis. A Field Brief contains:</p>
+<p>Tap <strong>Generate Field Brief</strong> for a short AI-assisted summary. It uses 1 AI analysis (Essential and Pro), or the one Field Brief included in the free trial. A Field Brief contains:</p>
 <div class="gallery">
 <figure>
 <img loading="lazy" src="img/40_field_brief.jpg" alt="A Field Brief for a company: 138 Entity List entries share the name, identity confidence INSUFFICIENT" />
@@ -602,6 +602,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 </ul>
 <h2 id="web-brief">Web Brief</h2>
 <p><strong>Generate Web Brief</strong> runs a live web search and writes a source-cited summary. It uses 1 Web Brief: Essential 5 per month, Pro 10 per month. Web Brief is not in the trial.</p>
+<p>A Web Brief is always based on a live search. If the search cannot be made, Sentinel does not write the brief from memory: it shows <code>Web search is temporarily unavailable. This Web Brief was not counted. Please try again in a moment.</code></p>
 <h2 id="what-uses-ai">What uses AI</h2>
 <div class="tw"><table>
 <colgroup>
@@ -641,7 +642,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 </tr>
 </tbody>
 </table></div>
-<p>AI features are included in Essential and Pro. The free trial includes no AI.</p>
+<p>AI features are included in Essential and Pro. The free trial includes one Field Brief and no other AI.</p>
 <h1 id="screening-tools">Screening tools</h1>
 <h2 id="sanctions-export-screening">Sanctions &amp; Export Screening</h2>
 <p>Screens a person or company against the <strong>U.S. Consolidated Screening List</strong>, official U.S. government data that includes the SDN List, the Entity List and the Denied Persons List, and the <strong>UK Sanctions List</strong>. Screening is included in every plan, including the trial, and does not use AI.</p>
@@ -1223,7 +1224,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <tr class="odd">
 <td>Price (U.S. / Canada)</td>
 <td>free, no card</td>
-<td>$24.99 / CA$34.99 per month</td>
+<td>$24.99 / CA$34.99 per month, or $199.99 / CA$279.99 per year (Essential Yearly)</td>
 <td>$59.99 / CA$79.99 per month</td>
 </tr>
 <tr class="even">
@@ -1252,13 +1253,13 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 </tr>
 <tr class="even">
 <td>AI features (Field Brief, Full Analysis, Web Brief, AI interpretation)</td>
-<td>no</td>
+<td>one Field Brief only</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
 <tr class="odd">
 <td>AI analyses (Field Brief 1, Full Analysis 2)</td>
-<td>none</td>
+<td>1 Field Brief for the whole trial</td>
 <td>5 per month</td>
 <td>20 per month</td>
 </tr>
@@ -1305,7 +1306,8 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <ul>
 <li>A Full Analysis counts as two AI analyses.</li>
 <li>Monthly counters reset at the start of each month (UTC).</li>
-<li>Subscriptions are monthly through Apple. You can subscribe during the trial (Home › <code>View Plans</code>, or Security › Subscription) and manage or cancel in your Apple account settings. Prices are set by the App Store and shown in the app in your currency.</li>
+<li><strong>Essential Yearly</strong> is the same Essential plan, billed once a year, with the same limits (AI analyses and Web Briefs are still counted per month). A monthly Essential subscriber can choose it on the plans screen. Pro is monthly.</li>
+<li>Subscriptions are billed through Apple. You can subscribe during the trial (Home › <code>View Plans</code>, or Security › Subscription) and manage or cancel in your Apple account settings. The plans screen takes each price from the App Store and shows it in your own currency; the prices in the table above are those of the U.S. and Canadian stores.</li>
 </ul>
 <h1 id="lawful-use">Lawful use</h1>
 <p>Sentinel is for lawful professional research by investigators and security professionals.</p>
@@ -1325,7 +1327,7 @@ hr{border:0;border-top:1px solid var(--line);margin:40px 0 16px}
 <p><strong>Does Sentinel check the sex offender registries automatically?</strong> No. Safety Before Contact opens the official sites in your browser.</p>
 <p><strong>Where do I find a Field Brief I made earlier?</strong> Home › TOOLS &amp; RECORDS › <strong>Field Briefs</strong>. If a case was active, it is also in the case’s notes.</p>
 <p><strong>Can someone see my case photos in the Photos app?</strong> No. Case photos are encrypted inside Sentinel. A photo you added from your library is still in your library until you delete it there.</p>
-<p><strong>Why does the trial not include AI?</strong> The trial lets you try everything that runs without AI: the automatic checks, guided sources, maps, Image Forensics, cases and PDFs. AI features come with Essential and Pro.</p>
+<p><strong>Which AI does the trial include?</strong> One AI Field Brief. Everything that runs without AI is included too: the automatic checks, guided sources, maps, Image Forensics, cases and PDFs. Full Analysis, Web Brief and the other AI features come with Essential and Pro.</p>
 <p><strong>Can I use Sentinel without AI?</strong> Yes. Answer <code>Not now</code> to the AI question, or withdraw AI data sharing in Security › Privacy. Searches, automated checks, guided links, maps, cases and notes all work without AI.</p>
 <p><strong>Does Wipe All Data restart my trial?</strong> No. Trial and usage counters are kept so that wiping data cannot reset them.</p>
 <p><strong>What happens when my trial ends?</strong> Sentinel shows a plans screen. Your data is kept on the device and is available again when you subscribe.</p>
